@@ -1,7 +1,7 @@
 [package]
 name = "helix-core"
 version = "0.1.0"
-authors = ["randspace0 <randspace@proton.me>"]
+authors = ["randspace <randspace@proton.me>"]
 edition = "2018"
 
 [dependencies]
